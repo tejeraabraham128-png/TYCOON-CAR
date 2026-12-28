@@ -1,0 +1,6 @@
+{
+  "name": "Marea",
+  "description": "Navega con tu barco de papel entre arrecifes, corrientes de viento y boyas doradas en esta travesía arcade costera.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
