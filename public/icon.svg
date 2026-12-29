@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <radialGradient id="bgGrad" cx="50%" cy="32%" r="72%">
+      <stop offset="0%" stop-color="#132b4a" />
+      <stop offset="58%" stop-color="#09182b" />
+      <stop offset="100%" stop-color="#050c16" />
+    </radialGradient>
+    <linearGradient id="metal" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc" />
+      <stop offset="45%" stop-color="#cbd5e1" />
+      <stop offset="100%" stop-color="#64748b" />
+    </linearGradient>
+    <linearGradient id="cyanArc" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284c7" />
+      <stop offset="60%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#e0f2fe" />
+    </linearGradient>
+    <linearGradient id="redZone" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f97316" />
+      <stop offset="100%" stop-color="#d94832" />
+    </linearGradient>
+  </defs>
+
+  <rect width="512" height="512" fill="url(#bgGrad)" />
+
+  <!-- Outer subtle blueprint ring -->
+  <circle cx="256" cy="256" r="204" fill="none" stroke="#38bdf8" stroke-opacity="0.18" stroke-width="3" />
+
+  <!-- Speedometer arc -->
+  <path d="M 102 332 A 174 174 0 1 1 384 148" fill="none" stroke="url(#cyanArc)" stroke-width="18" stroke-linecap="round" />
+  <!-- Redline arc -->
+  <path d="M 384 148 A 174 174 0 0 1 410 332" fill="none" stroke="url(#redZone)" stroke-width="18" stroke-linecap="round" />
+
+  <!-- Crisp metallic tick marks -->
+  <g stroke="#94a3b8" stroke-width="6" stroke-linecap="round" opacity="0.75">
+    <line x1="126" y1="306" x2="146" y2="296" />
+    <line x1="116" y1="230" x2="138" y2="234" />
+    <line x1="158" y1="156" x2="174" y2="172" />
+    <line x1="256" y1="112" x2="256" y2="136" />
+    <line x1="354" y1="156" x2="338" y2="172" />
+  </g>
+  <line x1="396" y1="230" x2="374" y2="234" stroke="#f97316" stroke-width="6" stroke-linecap="round" />
+
+  <!-- Sculpted V automotive badge -->
+  <path d="M 148 186 L 208 186 L 256 318 L 304 186 L 364 186 L 280 392 L 232 392 Z" fill="url(#metal)" />
+  <path d="M 192 186 L 216 186 L 256 296 L 296 186 L 320 186 L 256 356 Z" fill="#07111e" opacity="0.55" />
+
+  <!-- Turbo accent wing / needle -->
+  <path d="M 244 268 L 352 178 L 266 286 Z" fill="#d94832" />
+  <circle cx="256" cy="276" r="14" fill="#f8fafc" stroke="#0f172a" stroke-width="5" />
+
+  <!-- Subtle bottom label bar -->
+  <text x="256" y="446" text-anchor="middle" font-family="sans-serif" font-weight="800" font-size="36" letter-spacing="8" fill="#e2e8f0">VELOX</text>
+</svg>

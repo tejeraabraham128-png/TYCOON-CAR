@@ -39,6 +39,7 @@ import { ResearchView } from './components/ResearchView';
 import { StreetDriveView } from './components/StreetDriveView';
 import { StudioHQ } from './components/StudioHQ';
 import { TopBar, type OrientationMode } from './components/TopBar';
+import { OfflineIndicator } from './components/PWAInstallButton';
 
 const SPEED_CYCLE = [1, 2, 4, 0];
 const ORIENTATION_STORAGE_KEY = 'velox_orientation_v2';
@@ -616,6 +617,8 @@ export default function App() {
           </div>
         </div>
       )}
+
+      <OfflineIndicator />
 
       {/* Auto Critic Review Modal */}
       {reviewCar && (() => {

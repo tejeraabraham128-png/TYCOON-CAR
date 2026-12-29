@@ -18,6 +18,7 @@ import {
 import { MONTHS_ES } from '../carGame/catalog';
 import { formatCompact, formatMoney } from '../carGame/physics';
 import type { CompanyState } from '../carGame/types';
+import { PWAInstallButton } from './PWAInstallButton';
 
 export type OrientationMode = 'horizontal' | 'flipped';
 
@@ -170,8 +171,9 @@ export const TopBar: React.FC<TopBarProps> = ({
         </div>
       </div>
 
-      {/* Right: DLS5 + Orientation + Fullscreen + Audio + Home */}
+      {/* Right: Install + DLS5 + Orientation + Fullscreen + Audio + Home */}
       <div className="flex shrink-0 items-center gap-1">
+        <PWAInstallButton />
         <button
           type="button"
           onClick={onToggleDls5}
